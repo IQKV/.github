@@ -2,8 +2,8 @@
 
 > Production-ready **Hybrid Tenancy** SaaS foundation. One codebase for multi-tenant B2B or single-tenant B2C applications.
 
-[![Project Site](https://img.shields.io/badge/Project-iqkv.dev-blue?style=for-the-badge&logo=appveyor)](https://iqkv.dev)
-[![Live Demo](https://img.shields.io/badge/Demo-iqkv.site-success?style=for-the-badge&logo=playstation)](https://iqkv.site)
+[![Project Site](https://img.shields.io/badge/Project-platform.iqkv.com-blue?style=for-the-badge&logo=appveyor)](https://platform.iqkv.com)
+[![Live Demo](https://img.shields.io/badge/Demo-demo.iqkv.com?style=for-the-badge&logo=playstation)](https://demo.iqkv.com)
 
 <div align="center">
   <img src="https://github.com/dimdnk/dimdnk/blob/dev/screenshots/chrome_IS8q0S3OwG.gif?raw=true" width="800" alt="IQKV Platform — Tenant App + Platform Admin">
@@ -15,7 +15,7 @@
 **Tech Stack**: Java **25** + Spring Boot **4.x** + Spring AI **2.0**, React **19** + TypeScript **6** + Mantine **9**, PostgreSQL **17**, RabbitMQ, Ollama, Astro  
 **Key Features**: Hybrid Tenancy, JWT RS256, OAuth2/OIDC Federation, Stripe + Lemon Squeezy, Schema-per-tenant, Audit Logs, Notifications, LLM Chat (Ollama), FSD Architecture  
 **Deployment**: Kubernetes + Helm, Docker, Drone CI/CD 10-stage pipeline  
-**Links**: [iqkv.dev](https://iqkv.dev) | [iqkv.site](https://iqkv.site) | [app.iqkv.site](https://app.iqkv.site) | [admin.iqkv.site](https://admin.iqkv.site) | Apache 2.0
+**Links**: [platform.iqkv.com](https://platform.iqkv.com) | [demo.iqkv.com](https://demo.iqkv.com) | [app.demo.iqkv.com](https://app.demo.iqkv.com) | [admin.demo.iqkv.com](https://admin.demo.iqkv.com) | Apache 2.0
 
 <details>
 <summary><strong>💼 Business & UI Capabilities</strong></summary>
