@@ -3,7 +3,6 @@
 > Production-ready **Hybrid Tenancy** SaaS foundation. One codebase for multi-tenant B2B or single-tenant B2C applications.
 
 [![Project Site](https://img.shields.io/badge/Project-platform.iqkv.com-blue?style=for-the-badge&logo=appveyor)](https://platform.iqkv.com)
-[![Live Demo](https://img.shields.io/badge/Project-demo.iqkv.com?style=for-the-badge&logo=playstation)](https://demo.iqkv.com)
 
 <div align="center">
   <img src="https://github.com/dimdnk/dimdnk/blob/dev/screenshots/chrome_IS8q0S3OwG.gif?raw=true" width="800" alt="IQKV Platform — Tenant App + Platform Admin">
