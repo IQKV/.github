@@ -5,7 +5,7 @@
 [![Project Site](https://img.shields.io/badge/Project-platform.iqkv.com-blue?style=for-the-badge&logo=appveyor)](https://platform.iqkv.com)
 
 <div align="center">
-  <img src="https://github.com/dimdnk/dimdnk/blob/dev/screenshots/chrome_IS8q0S3OwG.gif?raw=true" width="800" alt="IQKV Platform — Tenant App + Platform Admin">
+  <img src="/brand/platform-demo.gif" width="800" alt="IQKV Platform — Tenant App + Platform Admin">
   <p><strong>Hybrid Tenancy SaaS Boilerplate</strong></p>
 </div>
 
